@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Only You ❤️</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      background:black;
+      color:white;
+      overflow:hidden;
+    }
+
+    .page{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      padding:30px;
+    }
+
+    .container{
+      width:350px;
+      padding:40px;
+      border-radius:20px;
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter:blur(10px);
+    }
+
+    h1{
+      color:#ff4d6d;
+      margin-bottom:20px;
+      font-size:40px;
+    }
+
+    p{
+      color:#ddd;
+      line-height:1.8;
+      font-size:17px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      padding:12px 28px;
+      border:none;
+      border-radius:30px;
+      background:#ff4d6d;
+      color:white;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    #page2{
+      display:none;
+    }
+
+    .question{
+      font-size:32px;
+      margin-bottom:30px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+      justify-content:center;
+    }
+
+    #yesBtn,#noBtn{
+      padding:12px 25px;
+      border:none;
+      border-radius:30px;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    #yesBtn{
+      background:#28c76f;
+      color:white;
+    }
+
+    #noBtn{
+      background:#ea5455;
+      color:white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- PAGE 1 -->
+
+  <div class="page" id="page1">
+
+    <div class="container">
+
+      <h1>Only You</h1>
+
+      <p>
+        I don’t know how to explain it…<br>
+        but talking with you makes my day better. ✨<br><br>
+
+        Maybe you’re becoming  
+        my favorite person already. 🖤
+      </p>
+
+      <button class="btn" onclick="nextPage()">
+        Tap Here
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- PAGE 2 -->
+
+  <div class="page" id="page2">
+
+    <div class="container">
+
+      <div class="question">
+        Do You Love Me? 🥺
+      </div>
+
+      <div class="buttons">
+
+        <button id="yesBtn">
+          Yes ❤️
+        </button>
+
+        <button id="noBtn" onclick="growYes()">
+          No 😢
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script>
+
+    function nextPage(){
+
+      document.getElementById("page1").style.display = "none";
+      document.getElementById("page2").style.display = "flex";
+
+    }
+
+    let size = 18;
+
+    function growYes(){
+
+      size += 10;
+
+      let yesBtn = document.getElementById("yesBtn");
+
+      yesBtn.style.fontSize = size + "px";
+
+      yesBtn.style.padding =
+      (size/2) + "px " + size + "px";
+
+    }
+
+    document.getElementById("yesBtn").onclick = function(){
+
+      alert("Yayyyyy ❤️");
+
+    }
+
+  </script>
+
+</body>
+</html>
